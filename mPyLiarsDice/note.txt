@@ -1,0 +1,1 @@
+you need to disconnect pico before using serial read as the repl terminal will deny access to the pico as only one device can connect to the pico at once
